@@ -1,0 +1,57 @@
+[
+  {
+    "id": "place",
+    "title": "Space, place & human–environment relationships",
+    "zh": "空间基因、场所依恋与人地关系",
+    "description": "How the physical structure, local identity and everyday experience of urban places shape residents’ attachment, perceived environments and inclusive access.",
+    "keywords": [
+      "Space genes",
+      "Place attachment",
+      "Public perception",
+      "Inclusive neighbourhoods"
+    ],
+    "papers": [
+      "built-environment-place-attachment-mediators",
+      "space-gene-and-place-attachment",
+      "objective-perceived-environments-place-attachment-nanjing",
+      "neighbourhood-linguistic-accessibility-singapore",
+      "inclusive-urban-village-redevelopment-co-ownership"
+    ]
+  },
+  {
+    "id": "landscape",
+    "title": "Urban perception & visual landscape",
+    "zh": "城市感知与视觉景观",
+    "description": "Understanding how people perceive and evaluate urban landscapes using multi-source spatial data, crowdsourced imagery, text and explainable machine learning.",
+    "keywords": [
+      "Visual landscape",
+      "Social media",
+      "Computer vision",
+      "Spatial analysis"
+    ],
+    "papers": [
+      "assessing-urban-visual-landscape-perception-sentiment",
+      "crowdsourcing-images-visual-quality-xiamen",
+      "mountain-sea-city-visual-network-xiamen",
+      "xiamen-city-view-planning"
+    ]
+  },
+  {
+    "id": "climate",
+    "title": "Urban form, climate & sustainability",
+    "zh": "城市形态、气候环境与可持续发展",
+    "description": "Examining the relationships between urban form, land use, heat exposure and energy consumption to inform climate-responsive planning.",
+    "keywords": [
+      "Urban thermal environment",
+      "Extreme heat",
+      "Land use",
+      "Energy use"
+    ],
+    "papers": [
+      "macro-scale-urban-form-extreme-heat-events",
+      "urban-land-use-characteristics-energy-usage",
+      "land-use-characteristics-extreme-heat-events",
+      "polycentric-structure-urban-thermal-environment"
+    ]
+  }
+]

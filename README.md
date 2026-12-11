@@ -1,96 +1,55 @@
-# Academic Pages
-**Academic Pages is a GitHub Pages template for personal and professional portfolio-oriented websites.**
+# 齐卓旭（Zhuoxu Qi）个人学术主页
 
-![Academic Pages template example](images/themes/homepage-light.png "Academic Pages template example")
+这是齐卓旭的[个人学术主页](https://qi-zhuoxu.github.io/)源码。网站采用原生 HTML、CSS 和 JavaScript，由 GitHub Pages 托管生成后的 HTML。原 AcademicPages 站点的论文和专利详情页路径继续有效。
 
-# Getting Started
+## 1. 本地预览（Mac）
 
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Click the "Use this template" button in the top right.
-1. On the "New repository" page, enter your public repository name as "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and add your content.
-1. Upload any files (like PDFs, .zip files, etc.) to the `files/` directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.
-1. Check status by going to the repository settings, in the "GitHub pages" section
-1. (Optional) Use the Jupyter notebooks or python scripts in the `markdown_generator` folder to generate markdown files for publications and talks from a TSV file.
-
-See more info at https://academicpages.github.io/
-
-## Running locally
-
-When you are initially working on your website, it is very useful to be able to preview the changes locally before pushing them to GitHub. To work locally you will need to:
-
-1. Clone the repository and made updates as detailed above.
-
-### Using a different IDE
-1. Make sure you have ruby-dev, bundler, and nodejs installed
-    
-    On most Linux distribution and [Windows Subsystem Linux](https://learn.microsoft.com/en-us/windows/wsl/about) the command is:
-    ```bash
-    sudo apt install ruby-dev ruby-bundler nodejs
-    ```
-    If you see error `Unable to locate package ruby-bundler`, `Unable to locate package nodejs `, run the following:
-    ```bash
-    sudo apt update && sudo apt upgrade -y
-    ```
-    then try run `sudo apt install ruby-dev ruby-bundler nodejs` again.
-
-    On MacOS the commands are:
-    ```bash
-    brew install ruby
-    brew install node
-    gem install bundler
-    ```
-1. Run `bundle install` to install ruby dependencies. If you get errors, delete Gemfile.lock and try again.
-
-    If you see file permission error like `Fetching bundler-2.6.3.gem ERROR:  While executing gem (Gem::FilePermissionError) You don't have write permissions for the /var/lib/gems/3.2.0 directory.` or `Bundler::PermissionError: There was an error while trying to write to /usr/local/bin.`
-    Install Gems Locally (Recommended):
-    ```bash
-    bundle config set --local path 'vendor/bundle'
-    ```
-    then try run `bundle install` again. If succeeded, you should see a folder called `vendor` and `.bundle`.
-
-1. Run `jekyll serve -l -H localhost` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change to Markdown (*.md) and HTML files, while changes to the core template and configuration (i.e., `_config.yml`) will require stoping and restarting Jekyll.
-    You may also try `bundle exec jekyll serve -l -H localhost` to ensure jekyll to use specific dependencies on your own local machine.
-
-If you are running on Linux it may be necessary to install some additional dependencies prior to being able to run locally: `sudo apt install build-essential gcc make`
-
-## Using Docker
-
-Working from a different OS, or just want to avoid installing dependencies? You can use the provided `Dockerfile` to build a container that will run the site for you if you have [Docker](https://www.docker.com/) installed.
-
-You can build and execute the container by running the following command in the repository:
+从 Git 仓库根目录生成并预览网站。
 
 ```bash
-chmod -R 777 .
-docker compose up
+python3 build.py
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-You should now be able to access the website from `localhost:4000`.
+Chrome 打开 <http://127.0.0.1:8000/>。本地预览通过 HTTP 加载 `/assets/` 等根目录相对路径。使用 Ctrl+C 停止预览服务。
 
-### Using the DevContainer in VS Code
+## 2. GitHub Pages 发布
 
-If you are using [Visual Studio Code](https://code.visualstudio.com/) you can use the [Dev Container](https://code.visualstudio.com/docs/devcontainers/containers) that comes with this Repository. Normally VS Code detects that a development container configuration is available and asks you if you want to use the container. If this doesn't happen you can manually start the container by **F1->DevContainer: Reopen in Container**. This restarts your VS Code in the container and automatically hosts your academic page locally on http://localhost:4000. All changes will be updated live to that page after a few seconds.
+仓库的 GitHub Pages 使用 **Deploy from a branch**，发布源为 `master` 的 `/(root)`。根目录中的 `.nojekyll` 使 Pages 直接发布生成文件。日常维护在本地更新结构化数据，运行 `build.py`，预览并审阅差异，再将结构化数据及生成文件一起提交和推送。推送后核对 GitHub 的 Pages 部署状态及线上变更。
 
-# Maintenance
+## 3. 后续维护（主要修改 4 个 JSON 文件）
 
-Bug reports and feature requests to the template should be [submitted via GitHub](https://github.com/academicpages/academicpages.github.io/issues/new/choose). For questions concerning how to style the template, please feel free to start a [new discussion on GitHub](https://github.com/academicpages/academicpages.github.io/discussions).
+| 文件 | 功能 |
+|---|---|
+| `content/profile.json` | 姓名、现职、单位、邮箱、介绍、教育履历、学术链接、News、精选成果 slug、科研和实践经历、更新时间 |
+| `content/publications.json` | 论文、会议论文、专利的标题、作者、类别、期刊、卷页、链接、简要介绍、日期、主题等 |
+| `content/research.json` | 研究方向、主题说明、关键词及关联论文 |
+| `content/honors.json` | 奖项、日期、获奖项目、授奖单位、个人/团队获奖类型 |
+| `assets/site.css` | 页面布局、颜色、字体及手机端、打印样式 |
+| `assets/site.js` | 手机菜单、论文搜索和筛选、CV 打印 |
+| `build.py` | 将上述数据生成 HTML；使用 Python 3 标准库，无需安装依赖 |
 
-This repository was forked (then detached) by [Stuart Geiger](https://github.com/staeiou) from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/), which is © 2016 Michael Rose and released under the MIT License (see LICENSE.md). It is currently being maintained by [Robert Zupko](https://github.com/rjzupkoii) and additional maintainers would be welcomed.
+例如新增论文：复制 `publications.json` 内相同类型的记录，修改标题、作者顺序、`authorship`、`category`、`date`、`year`、`venue`、`pubnote`、`paperurl`、`summary`，设置唯一的 `slug` 以及与之对应的 `/publication/slug/` 路径。`category` 使用 `lead_articles`（第一/通讯）、`coauthored_articles`（其他合作）、`conference_papers`（会议）、`patents`（授权发明专利）；`theme` 可使用研究方向中的 ID。需要出现在主页精选时，在 `profile.json` 的 `featured` 中加入该 slug；需要显示新闻时修改 `news`。
 
-## Bugfixes and enhancements
+修改后在根目录运行：
 
-If you have bugfixes and enhancements that you would like to submit as a pull request, you will need to [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) this repository as opposed to using it as a template. This will also allow you to [synchronize your copy](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) of template to your fork as well.
+```bash
+python3 build.py
+```
 
-Unfortunately, one logistical issue with a template theme like Academic Pages that makes it a little tricky to get bug fixes and updates to the core theme. If you use this template and customize it, you will probably get merge conflicts if you attempt to synchronize. If you want to save your various .yml configuration files and markdown files, you can delete the repository and fork it again. Or you can manually patch.
+脚本重新生成主要页面、详情页、站点地图和跳转页。首页成果统计自动从列表计算；CV、成果列表和详情页同步更新。然后用本地 HTTP 服务预览，并提交 JSON、生成的 HTML 等所有变更。建议不直接手动编辑生成的 HTML，避免下一次运行 `build.py` 覆盖修改。若移除某条记录，手动清理旧详情目录，并确认是否需要保留跳转链接。
 
----
-<div align="center">
-    
-![pages-build-deployment](https://github.com/academicpages/academicpages.github.io/actions/workflows/pages/pages-build-deployment/badge.svg)
-[![GitHub contributors](https://img.shields.io/github/contributors/academicpages/academicpages.github.io.svg)](https://github.com/academicpages/academicpages.github.io/graphs/contributors)
-[![GitHub release](https://img.shields.io/github/v/release/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/releases/latest)
-[![GitHub license](https://img.shields.io/github/license/academicpages/academicpages.github.io?color=blue)](https://github.com/academicpages/academicpages.github.io/blob/master/LICENSE)
+## 4. 待补充的资料与来源说明
 
-[![GitHub stars](https://img.shields.io/github/stars/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io)
-[![GitHub forks](https://img.shields.io/github/forks/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/fork)
-</div>
+- 新学校的官方工作邮箱：暂保留原主页及 2026 年论文所载 `qizhuoxu@seu.edu.cn`。若该邮箱已失效，请在 `profile.json` 更新后重新生成。
+- 学校/学院/系的正式英文名称；目前使用 `School of Architecture`、`Department of Urban and Rural Planning`、`Xi’an University of Architecture and Technology`。
+- 入职、博士毕业的具体年月。当前仅使用年份/Current，不补造具体月份；`2022–2026` 博士期间的终止年份为根据本次信息所作的默认判断。
+- WAF China 2022 证书授予设计组织，未列个人姓名；页面归入项目团队荣誉，不作为个人一等奖。
+- 原网页的期刊审稿、科研参与和设计实践经历沿用。需要新增主持课题、教学、招生、职务或学术服务时，应提供准确材料后再添加。
+- 英文姓名调整为论文中使用的 `Zhuoxu Qi`；如更偏好 `Qi Zhuoxu`，可在 `profile.json` 中更改。
+
+**不随网站发布**：上传的全文论文、专利证书和获奖证书（版权和不必要的个人信息考虑）。仅保留书目信息、已公开 DOI/来源链接及必要摘要。原模板的示例教学、博客、样例 PDF 等非个人学术内容未迁入；现有真实的 19 个论文/专利详情页地址均保留，另增加 2 个详情页。
+
+## 5. 发布核查
+
+核对首页的姓名、职称与成果统计，并打开 Research、Publications、Patents、Honors、CV 和本次修改涉及的详情页。检查旧链接、论文检索与筛选、手机菜单和 CV 打印。GitHub Pages 部署记录应与本次提交一致。
