@@ -232,7 +232,6 @@ def home_page():
     about = section(
         'About me',
         f"<p>{esc(PROFILE['background'])}</p>\n<p>{esc(appointment)} {esc(PROFILE['research_methods'])}</p>",
-        attributes='class="section reading-width"',
     )
     research_links = ''.join(f'<li>{link(theme["title"], "/research/#" + theme["id"])}</li>' for theme in THEMES)
     research = section('Research interests', f'<ul class="theme-list">{research_links}</ul>')
