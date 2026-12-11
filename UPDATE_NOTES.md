@@ -1,26 +1,13 @@
-# 2026-12-11 更新核查记录
+# Website update notes
 
-## 学术信息
+## English academic profile, December 2026
 
-- 现职：西安建筑科技大学城乡规划学系副教授（本次用户提供）；博士已毕业。
-- 原网站的 19 项成果（12 篇期刊文章、2 篇会议、5 项专利）保留真实条目及详情页路径。
-- 新增 Urban Studies 论文（2026-09-28 OnlineFirst，DOI 10.1177/00420980261486152，通讯作者），与 SAGE 出版页面一致。
-- Frontiers of Architectural Research 论文更新为第 15 卷，2357–2371 页；仍保留原 DOI。
-- 《城中村改造的包容性困局与共有产权模式探索——基于产权社会学视角》以所供网络首发 PDF 的 CNKI 链接为准，保留网络首发状态，不推断未提供的正式卷期页。
-- 全部 13 篇期刊论文按材料核对为 8 篇第一/通讯作者论文与 5 篇其他合作期刊论文；原网站 2 篇会议论文单列，不计入期刊数。不是将全部期刊论文总数写成 8 篇。
-- 新增第 6 项授权发明专利“一种简化OSM地图数据过短道路的方法及系统”，ZL 2024 1 0776971.9，CN 118800090 B，授权公告日 2026-04-28。六项专利均根据授权证书核对专利名、发明人顺序、专利号、公告号和日期。
-- 论文竞赛佳作奖为个人奖（2024-01-05）；河南省2023年度优秀城市规划设计奖一等奖（2024-02-26）为项目团队奖，齐卓旭在主要完成人名单中；2022世界建筑节中国评审团特别推荐作品为项目团队荣誉，证书授予组织。原 `WAFX 2022 Winners` 已纠正。
+- Updated the confirmed faculty affiliation, contact email, appointment, and education dates. The National University of Singapore entry records joint doctoral studies undertaken during the Southeast University PhD.
+- Simplified the home page to the introduction, About me, Research interests, and Selected publications. Updated the five representative review journals and four selected practice projects on the CV. Kept both research participant entries.
+- Kept the publication and patent records and URLs, the original citations for Chinese-language papers, and the previously verified individual and team awards. Added English display fields for patents.
 
-## 设计和技术决策
+## Static site migration, December 2026
 
-- 全站使用克制的深青绿色、暖白色及少量金色，突出学术研究而非模板装饰。
-- 英文为主，保留中文名、中文简介、中文成果与奖项原名。
-- 首页呈现学术身份、研究简介、自动统计、News、3 个研究主题、6 篇精选论文及获奖；研究主题是对已有论文内容的编辑归纳，不是新申报或已立项的项目。
-- Publications 页面提供搜索、年份及作者身份筛选；Patents、Honors 独立展示；CV 可打印/另存 PDF。
-- 采用轻量静态网站而非原 Jekyll 主题，保留实际成果详情路径和旧 about/resume 跳转；移除未使用模板示例。页面数据与展示分离，可重复生成，不需要在 GitHub 运行 Python。
-- 原照片仅压缩优化，未对人物外貌做生成式处理。
-- 源码包完成内部静态校验与本地浏览器渲染验证。正式发布情况以仓库的 Pages 部署记录为准。
-
-## 首页研究方向
-
-- 根据齐卓旭补充的长期研究方向更新首页英文导语和中文简介。论文、专利及研究主题条目沿用本版结构化资料。
+- Migrated the AcademicPages site to static HTML, CSS, and JavaScript generated locally from structured data. Kept the 19 existing detail URLs and the old About and CV redirects.
+- Added the Urban Studies paper and the sixth granted invention patent. Updated the Frontiers of Architectural Research citation to volume 15, pages 2357–2371. Kept the City Planning Review online-first record as documented in the source.
+- Retained the journal, conference, patent, and award records separately. The 2022 World Architecture Festival China entry recognises the design team, in line with the award certificate.

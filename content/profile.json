@@ -1,20 +1,18 @@
 {
   "name": "Zhuoxu Qi",
-  "name_zh": "齐卓旭",
   "position": "Associate Professor",
-  "position_zh": "副教授",
-  "department": "Department of Urban and Rural Planning",
-  "school": "School of Architecture",
+  "department": "Department of Urban Planning",
+  "college": "College of Architecture",
   "university": "Xi’an University of Architecture and Technology",
-  "affiliation_zh": "西安建筑科技大学建筑学院城乡规划学系",
   "location": "Xi’an, China",
-  "email": "qizhuoxu@seu.edu.cn",
+  "email": "qizhuoxu@gmail.com",
+  "appointment_start": "2026-12",
   "url": "https://qi-zhuoxu.github.io",
   "photo": "/images/portrait.jpg",
   "last_updated": "2026-12-11",
-  "bio": "I am an Associate Professor in the Department of Urban and Rural Planning at Xi’an University of Architecture and Technology. My research investigates the relationships between urban space, human perception and environmental performance, with particular interests in space genes, place attachment, visual landscapes and the urban thermal environment. I combine planning theory with multi-source spatiotemporal data, spatial analysis, machine learning and natural language processing.",
-  "background": "I received my PhD and master’s degree in Urban and Rural Planning from Southeast University under the supervision of Academician Jin Duan. I completed joint doctoral training at the National University of Singapore from May 2025 to May 2026 under Professor Heng Chye Kiang, and received my bachelor’s degree from Xi’an University of Architecture and Technology.",
-  "bio_zh": "齐卓旭，西安建筑科技大学建筑学院城乡规划学系副教授，东南大学城乡规划学博士，曾在新加坡国立大学开展联合博士培养。长期研究城市空间与环境条件如何被公众识别、理解、评价和使用，揭示其中的人—环境关系，并发展相应的空间评价与规划方法。具体议题包括城市空间与公众感知、人地关系、空间基因与场所依恋、城市视觉景观，以及城市形态与气候环境。研究结合城乡规划理论、多源时空数据、空间分析、机器学习与自然语言处理。",
+  "hero_intro": "My long-term research examines how people perceive, understand, and evaluate urban spaces and environmental conditions, and how they use those spaces. I seek to clarify human–environment relationships and develop methods for spatial assessment and planning.",
+  "background": "I received my PhD and master’s degrees in Urban and Rural Planning from Southeast University under the supervision of Academician Jin Duan. During my doctoral studies, I undertook joint PhD studies in Architecture at the National University of Singapore from May 2025 to May 2026 under the supervision of Professor Heng Chye Kiang. I received my bachelor’s degree in Urban and Rural Planning from Xi’an University of Architecture and Technology.",
+  "research_methods": "My research combines planning theory with multi-source spatiotemporal data, spatial analysis, machine learning, and natural language processing.",
   "links": [
     {
       "label": "Google Scholar",
@@ -39,65 +37,79 @@
   ],
   "education": [
     {
+      "institution": "Southeast University",
       "degree": "PhD in Urban and Rural Planning",
-      "institution": "Southeast University, China",
-      "period": "2022–2026",
+      "period": "Sep 2022 – Dec 2026",
       "detail": "Supervisor: Academician Jin Duan"
     },
     {
-      "degree": "Joint doctoral training",
-      "institution": "National University of Singapore, Singapore",
+      "institution": "National University of Singapore",
+      "degree": "Joint PhD in Architecture",
       "period": "May 2025 – May 2026",
       "detail": "Supervisor: Professor Heng Chye Kiang"
     },
     {
-      "degree": "Master’s degree in Urban and Rural Planning",
-      "institution": "Southeast University, China",
-      "period": "2019–2022",
+      "institution": "Southeast University",
+      "degree": "Master’s Degree in Urban and Rural Planning",
+      "period": "Sep 2019 – Jul 2022",
       "detail": "Supervisor: Academician Jin Duan"
     },
     {
-      "degree": "Bachelor’s degree in Urban and Rural Planning",
-      "institution": "Xi’an University of Architecture and Technology, China",
-      "period": "2014–2019",
+      "institution": "Xi’an University of Architecture and Technology",
+      "degree": "Bachelor’s Degree in Urban and Rural Planning",
+      "period": "Sep 2014 – Jul 2019",
       "detail": ""
     }
   ],
   "research_experience": [
-    "Participant, National Key R&D Program during the 13th Five-Year Plan: Planning Technologies for the Protection and Renovation of Characteristic Towns and Villages (2019YFD1100700).",
-    "Participant, Research Center for Territorial Spatial Planning, Ministry of Natural Resources: planning review, monitoring and evaluation, and industry management."
+    {
+      "organization": "National Key R&D Program of China",
+      "description": "Planning Technologies for the Protection and Renovation of Characteristic Towns and Villages (2019YFD1100700)",
+      "role": "Research Participant"
+    },
+    {
+      "organization": "Research Center for Territorial Spatial Planning, Ministry of Natural Resources",
+      "description": "Territorial spatial planning review, monitoring and evaluation, and industry management",
+      "role": "Research Participant"
+    }
   ],
   "service": [
-    "Sustainable Cities and Society",
-    "Ecological Indicators",
+    "Building and Environment",
+    "Cities",
     "Habitat International",
-    "Scientific Reports",
-    "Urban Informatics"
+    "Land Use Policy",
+    "Sustainable Cities and Society"
   ],
   "practice": [
     {
       "date": "2022-06",
-      "title": "Urban Design of Central Wuzhong District, Suzhou"
+      "title": "Urban Design of Central Wuzhong District, Suzhou",
+      "selected": true
     },
     {
       "date": "2021-03",
-      "title": "Overall Urban Design of Zhengzhou"
+      "title": "Overall Urban Design of Zhengzhou",
+      "selected": true
     },
     {
       "date": "2021-01",
-      "title": "Integrated Urban Design of Nanjing Honghua Airport Area"
+      "title": "Integrated Urban Design of Nanjing Honghua Airport Area",
+      "selected": false
     },
     {
       "date": "2020-10",
-      "title": "International Competition for Conceptual Urban Design of Dongfang, Hainan"
+      "title": "International Competition for Conceptual Urban Design of Dongfang, Hainan",
+      "selected": true
     },
     {
       "date": "2020-04",
-      "title": "Urban Design of the Western Riverside Area, Nantong"
+      "title": "Urban Design of the Western Riverside Area, Nantong",
+      "selected": false
     },
     {
       "date": "2020-03",
-      "title": "International Urban Design Competition for Nantong Wushui Area"
+      "title": "International Urban Design Competition for Nantong Wushui Area",
+      "selected": true
     }
   ],
   "featured": [
@@ -107,30 +119,5 @@
     "space-gene-and-place-attachment",
     "macro-scale-urban-form-extreme-heat-events",
     "crowdsourcing-images-visual-quality-xiamen"
-  ],
-  "hero_intro": "My long-term research examines how people perceive, understand, and evaluate urban spaces and environmental conditions, and how they use those spaces. I seek to clarify human–environment relationships and develop methods for spatial assessment and planning.",
-  "news": [
-    {
-      "date": "2026",
-      "text": "Joined Xi’an University of Architecture and Technology as Associate Professor."
-    },
-    {
-      "date": "Sep 2026",
-      "text": "New corresponding-author article in Urban Studies on neighbourhood linguistic accessibility.",
-      "link_text": "Urban Studies",
-      "url": "/publication/neighbourhood-linguistic-accessibility-singapore/"
-    },
-    {
-      "date": "2026",
-      "text": "Frontiers of Architectural Research article published in Volume 15, pages 2357–2371.",
-      "link_text": "Frontiers of Architectural Research",
-      "url": "/publication/built-environment-place-attachment-mediators/"
-    },
-    {
-      "date": "Apr 2026",
-      "text": "New granted invention patent on OSM road data simplification.",
-      "link_text": "granted invention patent",
-      "url": "/publication/osm-short-road-simplification-patent/"
-    }
   ]
 }

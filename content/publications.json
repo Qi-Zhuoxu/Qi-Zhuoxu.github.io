@@ -34,6 +34,17 @@
     "patent_holders": [
       "东南大学",
       "南京东南大学城市规划设计研究院有限公司"
+    ],
+    "title_en": "Method and System for Simplifying Excessively Short Roads in OpenStreetMap Data",
+    "inventors_en": [
+      "Jin Duan",
+      "Xinzhuo Zhao",
+      "Zhuoxu Qi",
+      "Chuyi Guo"
+    ],
+    "patent_holders_en": [
+      "Southeast University",
+      "Nanjing Southeast University Urban Planning and Design Institute Co., Ltd."
     ]
   },
   {
@@ -66,7 +77,11 @@
     "slug": "inclusive-urban-village-redevelopment-co-ownership",
     "year": 2026,
     "url": "/publication/inclusive-urban-village-redevelopment-co-ownership/",
-    "theme": "place"
+    "theme": "place",
+    "language": "zh-Hans",
+    "venue_original": "城市规划",
+    "summary_en": "This paper examines inclusion in urban village redevelopment from the perspective of property rights sociology. Using the Baishizhou redevelopment as a case, it proposes a co-ownership model for privately rented housing and argues for preserving housing inclusion as property rights are formalised.",
+    "pubnote_original": "网络首发"
   },
   {
     "title": "Revisiting the effects of the built environment on place attachment: Individual’s emotion and perceived built environment as mediators",
@@ -114,7 +129,10 @@
     "slug": "space-gene-and-place-attachment",
     "year": 2025,
     "url": "/publication/space-gene-and-place-attachment/",
-    "theme": "place"
+    "theme": "place",
+    "language": "zh-Hans",
+    "venue_original": "城市规划",
+    "summary_en": "Using a survey of residents in Gusu District, Suzhou, the study develops a framework linking space genes and place attachment. It examines how space genes and social attributes interact and finds positive associations of space genes and length of residence with place attachment."
   },
   {
     "title": "基于同道路多车道信息识别的OSM道路数据简化方法",
@@ -135,6 +153,17 @@
     "patent_holders": [
       "东南大学",
       "南京东南大学城市规划设计研究院有限公司"
+    ],
+    "title_en": "Method for Simplifying OpenStreetMap Road Data by Identifying Multiple Lanes on the Same Road",
+    "inventors_en": [
+      "Jin Duan",
+      "Xinzhuo Zhao",
+      "Zhuoxu Qi",
+      "Jintu Xu"
+    ],
+    "patent_holders_en": [
+      "Southeast University",
+      "Nanjing Southeast University Urban Planning and Design Institute Co., Ltd."
     ]
   },
   {
@@ -156,6 +185,17 @@
     "patent_holders": [
       "东南大学",
       "南京东南大学城市规划设计研究院有限公司"
+    ],
+    "title_en": "Method for Identifying Closed Loops to Merge in OpenStreetMap Urban Road Data",
+    "inventors_en": [
+      "Jin Duan",
+      "Xinzhuo Zhao",
+      "Zhuoxu Qi",
+      "Junjie Yang"
+    ],
+    "patent_holders_en": [
+      "Southeast University",
+      "Nanjing Southeast University Urban Planning and Design Institute Co., Ltd."
     ]
   },
   {
@@ -225,7 +265,19 @@
     "patent_holders": [
       "东南大学",
       "南京东南大学城市规划设计研究院有限公司"
-    ]
+    ],
+    "title_en": "Method and System for Urban Visual Landscape Assessment Using Structural Equation Modelling",
+    "inventors_en": [
+      "Jin Duan",
+      "Zhuoxu Qi",
+      "Feng Tan",
+      "Wenlong Lan"
+    ],
+    "patent_holders_en": [
+      "Southeast University",
+      "Nanjing Southeast University Urban Planning and Design Institute Co., Ltd."
+    ],
+    "summary_en": "The patent describes a method and system for assessing urban visual landscapes using structural equation modelling."
   },
   {
     "title": "Response to urban waterlogging control under different terrain conditions",
@@ -260,6 +312,20 @@
     "patent_holders": [
       "东南大学",
       "南京东南大学城市规划设计研究院有限公司"
+    ],
+    "title_en": "Method and System for Improving Urban Flood Resilience During Heavy Rainfall",
+    "inventors_en": [
+      "Yan Qian",
+      "Jin Duan",
+      "Runqing Shao",
+      "Zhuoxu Qi",
+      "Na Tian",
+      "Yiting Jiang",
+      "Yi Wu"
+    ],
+    "patent_holders_en": [
+      "Southeast University",
+      "Nanjing Southeast University Urban Planning and Design Institute Co., Ltd."
     ]
   },
   {
@@ -281,6 +347,17 @@
     "patent_holders": [
       "东南大学",
       "南京东南大学城市规划设计研究院有限公司"
+    ],
+    "title_en": "Method for Identifying and Extracting Morphological Features of Historic and Cultural Districts",
+    "inventors_en": [
+      "Jin Duan",
+      "Feng Tan",
+      "Zhuoxu Qi",
+      "Wenlong Lan"
+    ],
+    "patent_holders_en": [
+      "Southeast University",
+      "Nanjing Southeast University Urban Planning and Design Institute Co., Ltd."
     ]
   },
   {
@@ -342,7 +419,10 @@
     "slug": "mountain-sea-city-visual-network-xiamen",
     "year": 2023,
     "url": "/publication/mountain-sea-city-visual-network-xiamen/",
-    "theme": "landscape"
+    "theme": "landscape",
+    "language": "zh-Hans",
+    "venue_original": "规划师",
+    "summary_en": "The study examines the visual network connecting mountains, sea, and city across overall pattern, spatial connections, and urban fabric. Using Xiamen, it proposes a reconstruction approach that combines historical information with contemporary urban design and emphasises the continuity of local spatial culture and visual organisation."
   },
   {
     "title": "厦门城市眺望系统规划的途径与方法",
@@ -357,6 +437,9 @@
     "slug": "xiamen-city-view-planning",
     "year": 2021,
     "url": "/publication/xiamen-city-view-planning/",
-    "theme": "landscape"
+    "theme": "landscape",
+    "language": "zh-Hans",
+    "venue_original": "规划师",
+    "summary_en": "Using Xiamen’s city view system plan, the paper explores how historical views, planning visions, and public perception inform the study and design of urban views. It examines view system structure, changing visual experiences, viewsheds, visual quality assessment, and ways to incorporate findings into development control."
   }
 ]
