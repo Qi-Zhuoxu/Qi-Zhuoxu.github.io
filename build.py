@@ -138,7 +138,7 @@ for p in PUBS:
 
 # Old public page aliases and custom 404. GitHub Pages handles slashless directory URLs automatically.
 for path,target in [('/about/','/'),('/about.html','/'),('/resume/','/cv/'),('/resume.html','/cv/')]:
-    write(path,f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Page moved</title><meta http-equiv="refresh" content="0; url={target}"><link rel="canonical" href="{E(P["url"]+target)}"></head><body><p>Page moved. <a href="{target}">Continue</a>.</p></body></html>')
+    write(path,f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Page moved</title><link rel="icon" href="/images/favicon.svg" type="image/svg+xml"><meta http-equiv="refresh" content="0; url={target}"><link rel="canonical" href="{E(P["url"]+target)}"></head><body><p>Page moved. <a href="{target}">Continue</a>.</p></body></html>')
 write('/404.html',shell('Page not found','/404.html',pagehead('404','Page not found','This page may have moved. Return to the homepage or explore the publications.')+a('Back to homepage','/','button primary')))
 urls=[P['url']+url for _,url in NAV]+[P['url']+p['url'] for p in PUBS]
 write('/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{E(u)}</loc></url>' for u in urls)+'</urlset>')
